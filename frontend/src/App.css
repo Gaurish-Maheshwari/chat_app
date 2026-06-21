@@ -1,0 +1,16 @@
+.App { font-family: Arial, sans-serif; display: flex; justify-content: center; margin-top: 50px; }
+.joinChatContainer { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.joinChatContainer input { padding: 10px; font-size: 16px; border-radius: 5px; border: 1px solid #ccc; }
+.joinChatContainer button { padding: 10px 20px; font-size: 16px; cursor: pointer; background: #43a047; color: white; border: none; border-radius: 5px;}
+.chat-window { width: 350px; height: 450px; border: 1px solid #ccc; display: flex; flex-direction: column; border-radius: 8px;}
+.chat-header { background: #263238; color: white; padding: 10px; text-align: center; border-radius: 8px 8px 0 0;}
+.chat-body { flex: 1; padding: 10px; overflow-y: auto; background: #f4f7f6; }
+.message { display: flex; padding-bottom: 10px; }
+#you { justify-content: flex-end; }
+#other { justify-content: flex-start; }
+.message-content { background: #43a047; color: white; padding: 10px; border-radius: 8px; max-width: 200px; word-wrap: break-word;}
+#other .message-content { background: cornflowerblue; }
+.message-meta { display: flex; font-size: 12px; gap: 5px; margin-top: 5px; color: gray;}
+.chat-footer { display: flex; border-top: 1px solid #ccc; }
+.chat-footer input { flex: 1; padding: 10px; border: none; outline: none; border-radius: 0 0 0 8px;}
+.chat-footer button { padding: 10px 20px; background: #263238; color: white; border: none; cursor: pointer; border-radius: 0 0 8px 0;}
